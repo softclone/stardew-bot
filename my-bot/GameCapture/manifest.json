@@ -1,0 +1,9 @@
+{
+  "Name": "GameCapture",
+  "Author": "Quinn",
+  "Version": "1.0.0",
+  "SMAPI": "4.*",
+  "Description": "Game state inspection for FarmBot automation",
+  "UniqueID": "Quinn.GameCapture",
+  "EntryDll": "GameCapture.dll"
+}

@@ -1,0 +1,6 @@
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\obj\Debug\net6.0\FarmBot.csproj.AssemblyReference.cache
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\obj\Debug\net6.0\FarmBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\obj\Debug\net6.0\FarmBot.csproj.CoreCompileInputs.cache
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\bin\Debug\net6.0\FarmBot.deps.json
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\bin\Debug\net6.0\FarmBot.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\obj\Debug\net6.0\FarmBot.dll

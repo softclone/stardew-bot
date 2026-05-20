@@ -1,0 +1,9 @@
+{
+  "Name": "FarmBot",
+  "UniqueID": "Quinn.FarmBot",
+  "Author": "Quinn",
+  "Version": "0.0.1",
+  "SMAPI": "4.0.0",
+  "Description": "Hello world farm bot.",
+  "EntryDll": "FarmBot.dll"
+}

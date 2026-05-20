@@ -1,0 +1,33 @@
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\inspect.exe
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\inspect.deps.json
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\inspect.runtimeconfig.json
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\inspect.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\inspect.pdb
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\Stardew Valley.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\MonoGame.Framework.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\xTile.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\StardewValley.GameData.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\SkiaSharp.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\Steamworks.NET.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\GalaxyCSharp.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\Lidgren.Network.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\System.Data.HashFunction.Interfaces.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\BmFont.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\TextCopy.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\System.Data.HashFunction.xxHash.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\System.Data.HashFunction.Core.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\Stardew Valley.xml
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\MonoGame.Framework.xml
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\bin\Debug\net6.0\StardewValley.GameData.xml
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\inspect.csproj.AssemblyReference.cache
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\inspect.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\inspect.AssemblyInfoInputs.cache
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\inspect.AssemblyInfo.cs
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\inspect.csproj.CoreCompileInputs.cache
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\inspect.csproj.Up2Date
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\inspect.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\refint\inspect.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\inspect.pdb
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\inspect.genruntimeconfig.cache
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\FarmBot\inspect\obj\Debug\net6.0\ref\inspect.dll

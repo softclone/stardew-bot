@@ -1,0 +1,8 @@
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\GameCapture\obj\Release\net6.0\GameCapture.csproj.AssemblyReference.cache
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\GameCapture\obj\Release\net6.0\GameCapture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\GameCapture\obj\Release\net6.0\GameCapture.AssemblyInfoInputs.cache
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\GameCapture\obj\Release\net6.0\GameCapture.AssemblyInfo.cs
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\GameCapture\obj\Release\net6.0\GameCapture.csproj.CoreCompileInputs.cache
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\GameCapture\bin\Release\net6.0\GameCapture.deps.json
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\GameCapture\bin\Release\net6.0\GameCapture.dll
+C:\Users\user\.openclaw\workspace\stardew-bot\my-bot\GameCapture\obj\Release\net6.0\GameCapture.dll
